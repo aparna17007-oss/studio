@@ -195,7 +195,7 @@ export default function BookingForm() {
               </div>
           </div>
           
-          <Button type="submit" size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground" disabled={isSubmitting}>
+          <Button type="submit" size="lg" className="w-full" disabled={isSubmitting}>
             {isSubmitting ? 'Processing...' : 'Proceed to Payment'}
           </Button>
         </form>

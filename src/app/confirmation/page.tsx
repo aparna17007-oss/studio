@@ -54,7 +54,7 @@ export default function ConfirmationPage({ searchParams }: { searchParams: { app
         </CardContent>
       </Card>
 
-      <Button asChild size="lg" className="mt-8 bg-accent hover:bg-accent/90 text-accent-foreground">
+      <Button asChild size="lg" className="mt-8">
         <Link href="/">Book Another Appointment</Link>
       </Button>
     </div>

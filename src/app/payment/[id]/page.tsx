@@ -65,7 +65,7 @@ export default function PaymentPage({ params }: { params: { id: string } }) {
         </CardContent>
         <CardFooter>
           <form action={processPaymentWithId} className="w-full">
-            <Button size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground text-base">
+            <Button size="lg" className="w-full text-base">
               <CreditCard className="mr-2 h-5 w-5" /> Pay Now
             </Button>
           </form>
